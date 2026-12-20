@@ -1,0 +1,28 @@
+/* Project ribbon and closing section, shared by the public journeys. */
+.project-ribbon{scroll-snap-align:start;position:relative;z-index:30;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px 22px;padding:10px 20px;background:#15375f;color:#fff;font:400 15px/1.5 Rubik,Arial,sans-serif;text-align:center}
+.project-ribbon strong{font-weight:800}
+.project-ribbon a{padding:3px 0;color:#f3cfae;font-weight:700;text-decoration:underline;text-underline-offset:4px}
+.project-ribbon a:hover,.project-ribbon a:focus-visible{color:#fff}
+.more-journeys{max-width:1080px;margin:90px auto 50px;padding:0 20px;color:#183657;font-family:Rubik,Arial,sans-serif;text-align:center}
+.more-journeys h2{margin:0;color:#15375f;font-size:clamp(34px,4vw,54px);font-weight:400;line-height:1.1}
+.more-journeys h2 strong{font-weight:900}
+.more-lead{max-width:60ch;margin:14px auto 30px;color:#526a83;font-size:18px;line-height:1.6}
+.more-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:14px;text-align:start}
+.more-card{display:flex;flex-direction:column;gap:8px;min-height:170px;padding:24px;border-radius:24px;background:#f1f4f8;color:#15375f;text-decoration:none;transition:background-color .2s}
+.more-card small{color:#9b5a35;font-size:14px;font-weight:700}
+.more-card strong{font-size:24px;font-weight:900;line-height:1.15}
+.more-card span{margin-top:auto;color:#526a83;font-size:16px;line-height:1.5}
+.more-card span span{margin:0;color:inherit}
+.more-card:hover{background:#e3eaf1}
+.more-card--main{background:#15375f;color:#fff}
+.more-card--main small{color:#f3cfae}.more-card--main span{color:#dce7f2}
+.more-card--main:hover{background:#0e2d50}
+.more-journeys h3{margin:46px 0 18px;color:#15375f;font-size:26px;font-weight:800}
+.more-posters{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.more-poster{display:grid;gap:12px;padding:12px 12px 16px;border-radius:20px;background:#f1f4f8;color:#15375f;font-size:17px;text-decoration:none}
+.more-poster img{display:block;width:100%;height:auto;border-radius:12px;background:#fff}
+.more-poster:hover{background:#e3eaf1}
+.more-contact{margin:36px 0 0;color:#526a83;font-size:17px}
+.more-contact a{color:#15375f;font-weight:700}
+.more-journeys a:focus-visible,.project-ribbon a:focus-visible{outline:3px solid #e9bd91;outline-offset:3px}
+@media(max-width:760px){.more-journeys{margin-top:60px;padding:0 4px}.more-grid,.more-posters{grid-template-columns:1fr}.more-card{min-height:0}}
